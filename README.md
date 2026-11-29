@@ -30,6 +30,7 @@
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3921-score-validator](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3921-score-validator/) | Easy |
@@ -110,6 +111,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Counting
@@ -121,6 +123,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2347-best-poker-hand](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/2347-best-poker-hand/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Thamaraichandhiran-G/leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
